@@ -1,0 +1,37 @@
+2026-04-22 14:19:16,609 - trading_bot - INFO - Initializing trading bot...
+2026-04-22 14:19:17,543 - trading_bot - INFO - Successfully connected to Binance Futures Testnet
+2026-04-22 14:19:17,771 - trading_bot - ERROR - API Error getting balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:19:17,772 - trading_bot - WARNING - Could not fetch balance: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:19:17,777 - trading_bot - INFO - Processing order: BUY 0.001 BTCUSDT
+2026-04-22 14:19:17,778 - trading_bot - INFO - Validation passed for order: BUY 0.001 BTCUSDT MARKET
+2026-04-22 14:19:17,778 - trading_bot - INFO - Order Request: BUY MARKET 0.001 BTCUSDT
+2026-04-22 14:19:17,779 - trading_bot - INFO - Placing MARKET BUY order: 0.001 BTCUSDT
+2026-04-22 14:19:18,004 - trading_bot - ERROR - Binance API Error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:19:18,005 - trading_bot - ERROR - Failed to place order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:21:31,519 - trading_bot - INFO - Initializing trading bot...
+2026-04-22 14:21:32,327 - trading_bot - INFO - Successfully connected to Binance Futures Testnet
+2026-04-22 14:21:32,665 - trading_bot - INFO - USDT Balance: 5000.0
+2026-04-22 14:21:32,667 - trading_bot - INFO - Processing order: BUY 0.001 BTCUSDT
+2026-04-22 14:21:32,667 - trading_bot - INFO - Validation passed for order: BUY 0.001 BTCUSDT MARKET
+2026-04-22 14:21:32,668 - trading_bot - INFO - Order Request: BUY MARKET 0.001 BTCUSDT
+2026-04-22 14:21:32,668 - trading_bot - INFO - Placing MARKET BUY order: 0.001 BTCUSDT
+2026-04-22 14:21:32,896 - trading_bot - INFO - Order placed successfully: {'orderId': 13060760572, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ42d3f526beb3fb4cf1d452', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776847892768}
+2026-04-22 14:21:32,896 - trading_bot - INFO - Order Response: {'orderId': 13060760572, 'status': 'NEW', 'executedQty': '0.0000', 'origQty': '0.0010', 'price': '0.00', 'avgPrice': '0.00', 'side': 'BUY', 'type': 'MARKET'}
+2026-04-22 14:27:04,984 - trading_bot - INFO - Initializing trading bot...
+2026-04-22 14:27:06,033 - trading_bot - INFO - Successfully connected to Binance Futures Testnet
+2026-04-22 14:27:06,273 - trading_bot - INFO - USDT Balance: 4999.96881888
+2026-04-22 14:27:06,276 - trading_bot - INFO - Processing order: BUY 0.001 BTCUSDT
+2026-04-22 14:27:06,276 - trading_bot - INFO - Validation passed for order: BUY 0.001 BTCUSDT MARKET
+2026-04-22 14:27:06,276 - trading_bot - INFO - Order Request: BUY MARKET 0.001 BTCUSDT
+2026-04-22 14:27:06,276 - trading_bot - INFO - Placing MARKET BUY order: 0.001 BTCUSDT
+2026-04-22 14:27:06,796 - trading_bot - INFO - Order placed successfully: {'orderId': 13060775260, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-Cb7ytekJ54c7e2457897da28623eeb', 'price': '0.00', 'avgPrice': '78029.900000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQty': '0.0010', 'cumQuote': '78.029900', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776848226660}
+2026-04-22 14:27:06,797 - trading_bot - INFO - Order Response: {'orderId': 13060775260, 'status': 'FILLED', 'executedQty': '0.0010', 'origQty': '0.0010', 'price': '0.00', 'avgPrice': '78029.900000', 'side': 'BUY', 'type': 'MARKET'}
+2026-04-22 14:29:20,141 - trading_bot - INFO - Initializing trading bot...
+2026-04-22 14:29:20,825 - trading_bot - INFO - Successfully connected to Binance Futures Testnet
+2026-04-22 14:29:21,061 - trading_bot - INFO - USDT Balance: 4999.93760692
+2026-04-22 14:29:21,062 - trading_bot - INFO - Processing order: SELL 0.001 BTCUSDT
+2026-04-22 14:29:21,062 - trading_bot - INFO - Validation passed for order: SELL 0.001 BTCUSDT LIMIT
+2026-04-22 14:29:21,063 - trading_bot - INFO - Order Request: SELL LIMIT 0.001 BTCUSDT @ 85000.0
+2026-04-22 14:29:21,063 - trading_bot - INFO - Placing LIMIT SELL order: 0.001 BTCUSDT @ 85000.0
+2026-04-22 14:29:21,279 - trading_bot - INFO - Order placed successfully: {'orderId': 13060780831, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJdb98894af676df693cd1ac', 'price': '85000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776848361137}
+2026-04-22 14:29:21,279 - trading_bot - INFO - Order Response: {'orderId': 13060780831, 'status': 'NEW', 'executedQty': '0.0000', 'origQty': '0.0010', 'price': '85000.00', 'avgPrice': '0.00', 'side': 'SELL', 'type': 'LIMIT'}
